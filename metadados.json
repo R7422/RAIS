@@ -1,0 +1,22 @@
+{
+  "url_fonte": "https://arquivos.receitafederal.gov.br/index.php/s/YggdBLfdninEJX9",
+  "data_acesso": "2026-12-16",
+  "competencia": "2026-12",
+  "arquivos": [
+    "estab0.ESTABELE",
+    "estab1.ESTABELE",
+    "estab2.ESTABELE",
+    "estab3.ESTABELE",
+    "estab4.ESTABELE",
+    "estab5.ESTABELE",
+    "estab6.ESTABELE",
+    "estab7.ESTABELE",
+    "estab8.ESTABELE",
+    "estab9.ESTABELE"
+  ],
+  "filtros": {
+    "uf": null,
+    "situacao": null,
+    "cnae_principal": null
+  }
+}
